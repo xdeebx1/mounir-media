@@ -3,12 +3,12 @@
  "fallback_base_url": "https://raw.githubusercontent.com/xdeebx1/mounir-media/main/",
  "branch": "main",
  "repo": "xdeebx1/mounir-media",
- "count": 323,
- "total_bytes": 1409417882,
- "format": "MP3 128 kbps CBR, 44.1 kHz stereo, loudness-normalised to -16 LUFS",
+ "count": 327,
+ "total_bytes": 1425848573,
+ "format": "MP3 128 kbps CBR, 44.1 kHz stereo, -16 LUFS",
  "notes": [
-  "one file per song; albums وطن and باب الجمال are a single continuous recording each, flagged continuous_album",
-  "files above 20 MB (jsDelivr cap) use raw.githubusercontent.com; currently only باب الجمال"
+  "one file per song; albums وطن and باب الجمال are one continuous recording each (continuous_album)",
+  "files over 20 MB use raw.githubusercontent.com"
  ],
  "tracks": [
   {
@@ -23,7 +23,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ahmar_Shayfayef_Original_Quality/06.Ekrar.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "أحمر شفايف",
@@ -37,7 +38,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ahmar_Shayfayef_Original_Quality/04.Banat.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "أحمر شفايف",
@@ -51,7 +53,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ahmar_Shayfayef_Original_Quality/02.Ahmar.Shayfayef.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "أحمر شفايف",
@@ -65,7 +68,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ahmar_Shayfayef_Original_Quality/03.Bahr.El.Hayah.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "أحمر شفايف",
@@ -79,7 +83,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ahmar_Shayfayef_Original_Quality/01.Ah.Ya.Asmarany.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "أحمر شفايف",
@@ -93,7 +98,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/samirovic-9/vtcxhrgda9fl",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "أحمر شفايف",
@@ -107,7 +113,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/raedhamouri/horreyya-mohamad-moneer",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "أحمر شفايف",
@@ -121,7 +128,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/samirovic-9/vtlnpwq2m97q",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "أحمر شفايف",
@@ -135,7 +143,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ahmar_Shayfayef_Original_Quality/05.Ebky.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "أحمر شفايف",
@@ -149,7 +158,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ahmar_Shayfayef_Original_Quality/07.Henaiena.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "أسامينا",
@@ -163,7 +173,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A96491480",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "أسامينا",
@@ -177,7 +188,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A279802675",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "أسامينا",
@@ -191,7 +203,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A279561038",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "أسامينا",
@@ -205,7 +218,8 @@
    "continuous_album": false,
    "source": "same recording as شبابيك",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Shababek_Original_Quality/06.Shagar.El.Lamoon.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": "compilation track, identical title to the album original"
   },
   {
    "album": "أسامينا",
@@ -219,7 +233,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A192423116",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "أسامينا",
@@ -233,7 +248,8 @@
    "continuous_album": false,
    "source": "same recording as بنتولد",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Benetweled_Original_Quality/03.Bentweled.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": "compilation track, identical title to the album original"
   },
   {
    "album": "أسامينا",
@@ -247,7 +263,8 @@
    "continuous_album": false,
    "source": "same recording as شبابيك",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Shababek_Original_Quality/03.El.Koon.Kolo.Beydor.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": "compilation track, identical title to the album original"
   },
   {
    "album": "أسامينا",
@@ -261,7 +278,8 @@
    "continuous_album": false,
    "source": "same recording as محمد منير (المعروف بـعلموني عنيكي)",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Alymony_3neeky_Original_Quality/03.Amana.Ya.Bahr.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": "compilation track, identical title to the album original"
   },
   {
    "album": "أسامينا",
@@ -275,7 +293,8 @@
    "continuous_album": false,
    "source": "same recording as طعم البيوت",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Taam_El_Beyout_Original_Quality/07.Soa-al.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": "compilation track, identical title to the album original"
   },
   {
    "album": "أنا قلبي مساكن شعبية",
@@ -289,7 +308,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ana_Albey_Masaken_Original_Quality/11.So.Ya.So.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "أنا قلبي مساكن شعبية",
@@ -303,7 +323,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ana_Albey_Masaken_Original_Quality/02.Betbeadeiny.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "أنا قلبي مساكن شعبية",
@@ -317,7 +338,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ana_Albey_Masaken_Original_Quality/06.Hekayty.Ma.El.Zaman.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "أنا قلبي مساكن شعبية",
@@ -331,7 +353,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ana_Albey_Masaken_Original_Quality/01.Ana.Albey.Masaken.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "أنا قلبي مساكن شعبية",
@@ -345,7 +368,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ana_Albey_Masaken_Original_Quality/07.Lama.El.Nasim.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "أنا قلبي مساكن شعبية",
@@ -359,7 +383,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ana_Albey_Masaken_Original_Quality/03.Eineek.Helwen.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "أنا قلبي مساكن شعبية",
@@ -373,7 +398,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ana_Albey_Masaken_Original_Quality/09.Shai.Men.Baaed.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "أنا قلبي مساكن شعبية",
@@ -387,7 +413,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ana_Albey_Masaken_Original_Quality/08.Okhrog.Mel.Beban.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "أنا قلبي مساكن شعبية",
@@ -401,7 +428,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ana_Albey_Masaken_Original_Quality/05.Fi.Dayret.El.Rehla.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "أنا قلبي مساكن شعبية",
@@ -415,7 +443,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ana_Albey_Masaken_Original_Quality/04.El.Nawasy.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "أنا قلبي مساكن شعبية",
@@ -429,7 +458,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ana_Albey_Masaken_Original_Quality/10.So.Ya.So.(Remix).mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "إتكلمي",
@@ -443,7 +473,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Etkalmey_Original_Quality/08.Oqd.El.Fol.Wel.Yasmin.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "إتكلمي",
@@ -457,7 +488,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Etkalmey_Original_Quality/05.El.Tareq.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "إتكلمي",
@@ -471,7 +503,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Etkalmey_Original_Quality/04.El.Haqeqa.Wel.Melad.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "إتكلمي",
@@ -485,7 +518,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Etkalmey_Original_Quality/02.Baateb.Aliki.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "إتكلمي",
@@ -499,7 +533,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Etkalmey_Original_Quality/06.Etkalmey.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "إتكلمي",
@@ -513,7 +548,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Etkalmey_Original_Quality/09.Oum.El.Dafayer.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "إتكلمي",
@@ -527,7 +563,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Etkalmey_Original_Quality/03.El.Awtar.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "إتكلمي",
@@ -541,7 +578,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Etkalmey_Original_Quality/01.Amar.Rahely.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "إتكلمي",
@@ -555,7 +593,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Etkalmey_Original_Quality/10.Ya.Leila.Oody.Tany.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "إتكلمي",
@@ -569,7 +608,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Etkalmey_Original_Quality/07.Hayla.Hayla.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "إفتح قلبك",
@@ -583,7 +623,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Eftah_Albak_Original_Quality/08.Ya%20Haltara.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "إفتح قلبك",
@@ -597,7 +638,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Eftah_Albak_Original_Quality/04.Ganeney%20Tol%20El%20Beaad.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "إفتح قلبك",
@@ -611,7 +653,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Eftah_Albak_Original_Quality/01.Ainak%20Taht%20El%20Amar.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "إفتح قلبك",
@@ -625,7 +668,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Eftah_Albak_Original_Quality/05.Lw%20Batlna%20Nehlm%20Nemoot.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "إفتح قلبك",
@@ -639,7 +683,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Eftah_Albak_Original_Quality/03.Eftah%20Albak.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "إفتح قلبك",
@@ -653,7 +698,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Eftah_Albak_Original_Quality/02.Alb%20El%20Watn%20Magrouh.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "إفتح قلبك",
@@ -667,7 +713,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Eftah_Albak_Original_Quality/06.Sah%20Ya%20Badah.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "إفتح قلبك",
@@ -681,7 +728,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Eftah_Albak_Original_Quality/07.Ya%20Ba%20Ya%20Ba.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "إمبارح كان عمري عشرين",
@@ -695,7 +743,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Embareh_Kan_Omry_Eshreen_Original_Quality/02.Amar.El.Hawa.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "إمبارح كان عمري عشرين",
@@ -709,7 +758,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Embareh_Kan_Omry_Eshreen_Original_Quality/11.Wailli.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "إمبارح كان عمري عشرين",
@@ -723,7 +773,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Embareh_Kan_Omry_Eshreen_Original_Quality/04.Eidaya.Fi.Geoby.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "إمبارح كان عمري عشرين",
@@ -737,7 +788,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Embareh_Kan_Omry_Eshreen_Original_Quality/05.Embareh.Kan.Omry.Eshreen.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "إمبارح كان عمري عشرين",
@@ -751,7 +803,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Embareh_Kan_Omry_Eshreen_Original_Quality/01.Alb.Fady.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "إمبارح كان عمري عشرين",
@@ -765,7 +818,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Embareh_Kan_Omry_Eshreen_Original_Quality/03.Benengereih.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "إمبارح كان عمري عشرين",
@@ -779,7 +833,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Embareh_Kan_Omry_Eshreen_Original_Quality/07.Hikaytto.Hekaya.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "إمبارح كان عمري عشرين",
@@ -793,7 +848,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Embareh_Kan_Omry_Eshreen_Original_Quality/10.Soutik.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "إمبارح كان عمري عشرين",
@@ -807,7 +863,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Embareh_Kan_Omry_Eshreen_Original_Quality/09.Sayyad.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "إمبارح كان عمري عشرين",
@@ -821,7 +878,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Embareh_Kan_Omry_Eshreen_Original_Quality/06.Hader.Ya.Zahr.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "إمبارح كان عمري عشرين",
@@ -835,7 +893,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Embareh_Kan_Omry_Eshreen_Original_Quality/08.Sayyad.(Remix).mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الأرض .. السلام (مدد)",
@@ -849,7 +908,8 @@
    "continuous_album": false,
    "source": "same recording as الأرض .. السلام (مدد)",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Ard_W_El_Salam_Original_Quality/05.Madad.Ya.Rasoul.Allah(Remix).mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": "compilation track, identical title to the album original"
   },
   {
    "album": "الأرض .. السلام (مدد)",
@@ -863,7 +923,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Ard_W_El_Salam_Original_Quality/10.Salli.Ya.Wahb.El.Safaa.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الأرض .. السلام (مدد)",
@@ -877,7 +938,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Ard_W_El_Salam_Original_Quality/02.Allah.Allah.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الأرض .. السلام (مدد)",
@@ -891,7 +953,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Ard_W_El_Salam_Original_Quality/08.Salah.Fi.Ser.We.Gahr.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الأرض .. السلام (مدد)",
@@ -905,7 +968,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Ard_W_El_Salam_Original_Quality/09.Salatak.Ya.Mawlaay.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الأرض .. السلام (مدد)",
@@ -919,7 +983,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Ard_W_El_Salam_Original_Quality/07.Salah.Al.Moustafa.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الأرض .. السلام (مدد)",
@@ -933,7 +998,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Ard_W_El_Salam_Original_Quality/01.Abshero.Ya.Shabab.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الأرض .. السلام (مدد)",
@@ -947,7 +1013,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Ard_W_El_Salam_Original_Quality/03.Ashraka.Al.Badr.2.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الأرض .. السلام (مدد)",
@@ -961,7 +1028,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Ard_W_El_Salam_Original_Quality/05.Madad.Ya.Rasoul.Allah(Remix).mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الأرض .. السلام (مدد)",
@@ -975,7 +1043,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Ard_W_El_Salam_Original_Quality/06.Madad.Ya.Rasoul.Allah.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الروح للروح دايماً بتحن",
@@ -989,7 +1058,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Roh_Lel_Rouh_Daiman_Bethen_Original_Quality/08-Mesh.layeq.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الروح للروح دايماً بتحن",
@@ -1003,7 +1073,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Roh_Lel_Rouh_Daiman_Bethen_Original_Quality/03%20-%20El%20Leila%20Bayet%203ndana.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الروح للروح دايماً بتحن",
@@ -1017,7 +1088,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/mostafa-sabry-256600406/mohamed_mounir-10el_roh_lel_rouh_daiman_bethe",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الروح للروح دايماً بتحن",
@@ -1031,7 +1103,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Roh_Lel_Rouh_Daiman_Bethen_Original_Quality/06%20-%20Khty%20Khty.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الروح للروح دايماً بتحن",
@@ -1045,7 +1118,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Roh_Lel_Rouh_Daiman_Bethen_Original_Quality/07%20-%20Lola%20El%20Hokouma.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الروح للروح دايماً بتحن",
@@ -1059,7 +1133,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Roh_Lel_Rouh_Daiman_Bethen_Original_Quality/04%20-%20Al%20Shaheed.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الروح للروح دايماً بتحن",
@@ -1073,7 +1148,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Roh_Lel_Rouh_Daiman_Bethen_Original_Quality/05%20-%20Hob%20W%20Hob.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الروح للروح دايماً بتحن",
@@ -1087,7 +1163,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Roh_Lel_Rouh_Daiman_Bethen_Original_Quality/02%20-%203aysh.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الروح للروح دايماً بتحن",
@@ -1101,7 +1178,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Roh_Lel_Rouh_Daiman_Bethen_Original_Quality/09-ElMoghani.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الروح للروح دايماً بتحن",
@@ -1115,7 +1193,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Roh_Lel_Rouh_Daiman_Bethen_Original_Quality/01%20-%20Elly%20Ghayb.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الطول واللون والحرية",
@@ -1129,7 +1208,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Tool_We_Loun_Wel_Horreya_Original_Quality/08.Taalaly.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "الطول واللون والحرية",
@@ -1143,7 +1223,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Tool_We_Loun_Wel_Horreya_Original_Quality/07.Sehr.El.Maghna.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "الطول واللون والحرية",
@@ -1157,7 +1238,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Tool_We_Loun_Wel_Horreya_Original_Quality/02.El.Tool.W.loun.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "الطول واللون والحرية",
@@ -1171,7 +1253,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Tool_We_Loun_Wel_Horreya_Original_Quality/06.Saghir.El.Sen.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "الطول واللون والحرية",
@@ -1185,7 +1268,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Tool_We_Loun_Wel_Horreya_Original_Quality/05.Nana.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "الطول واللون والحرية",
@@ -1199,7 +1283,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Tool_We_Loun_Wel_Horreya_Original_Quality/01.Asfour.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "الطول واللون والحرية",
@@ -1213,7 +1298,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Tool_We_Loun_Wel_Horreya_Original_Quality/03.Gedo.Ya.Tayeb.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "الطول واللون والحرية",
@@ -1227,7 +1313,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Tool_We_Loun_Wel_Horreya_Original_Quality/04.Heya.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "الفرحة",
@@ -1241,7 +1328,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Farha_Original_Quality/03.El.Farha.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الفرحة",
@@ -1255,7 +1343,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Farha_Original_Quality/08.Oum.El.Khodoud.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الفرحة",
@@ -1269,7 +1358,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Farha_Original_Quality/10.Ya.Lalaly.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الفرحة",
@@ -1283,7 +1373,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Farha_Original_Quality/02.Baeaena.Le.Baadena.mp3",
-   "evidence_level": "insufficient"
+   "evidence_level": "insufficient",
+   "note": ""
   },
   {
    "album": "الفرحة",
@@ -1297,7 +1388,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Farha_Original_Quality/07.Hader.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الفرحة",
@@ -1311,7 +1403,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Farha_Original_Quality/04.El.Forsa.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الفرحة",
@@ -1325,7 +1418,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Farha_Original_Quality/01.Anqod.El.Eanab.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الفرحة",
@@ -1339,7 +1433,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Farha_Original_Quality/06.Fain.El.Haeea.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الفرحة",
@@ -1353,7 +1448,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Farha_Original_Quality/05.Enty.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الفرحة",
@@ -1367,7 +1463,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_El_Farha_Original_Quality/09.Seya.Seya.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الليلة يا سمرة الجزء الثاني",
@@ -1381,7 +1478,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1252297042",
-   "evidence_level": "direct"
+   "evidence_level": "direct",
+   "note": ""
   },
   {
    "album": "الليلة يا سمرة الجزء الثاني",
@@ -1395,7 +1493,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A96497087",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "الليلة يا سمرة الجزء الثاني",
@@ -1409,7 +1508,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/abdelrhmandiab/bptajxxjlmbj",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "الليلة يا سمرة الجزء الثاني",
@@ -1423,7 +1523,8 @@
    "continuous_album": false,
    "source": "same recording as محمد منير (المعروف بـعلموني عنيكي)",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Alymony_3neeky_Original_Quality/02.Alemoony.Ainayk.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": "compilation track, identical title to the album original"
   },
   {
    "album": "الليلة يا سمرة الجزء الثاني",
@@ -1437,7 +1538,8 @@
    "continuous_album": false,
    "source": "same recording as محمد منير (المعروف بـعلموني عنيكي)",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Alymony_3neeky_Original_Quality/07.Ol.Lil.Ghareb.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": "compilation track, identical title to the album original"
   },
   {
    "album": "الليلة يا سمرة الجزء الثاني",
@@ -1451,7 +1553,8 @@
    "continuous_album": false,
    "source": "same recording as محمد منير (المعروف بـعلموني عنيكي)",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Alymony_3neeky_Original_Quality/10.Ya.Sabeya.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": "compilation track, identical title to the album original"
   },
   {
    "album": "الليلة يا سمرة الجزء الثاني",
@@ -1465,7 +1568,8 @@
    "continuous_album": false,
    "source": "same recording as محمد منير (المعروف بـعلموني عنيكي)",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Alymony_3neeky_Original_Quality/05.El.Rezq.Ala.Allah.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": "compilation track, identical title to the album original"
   },
   {
    "album": "الليلة يا سمرة الجزء الثاني",
@@ -1479,7 +1583,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A94953460",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "الليلة يا سمرة الجزء الثاني",
@@ -1493,7 +1598,8 @@
    "continuous_album": false,
    "source": "same recording as شبابيك",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Shababek_Original_Quality/06.Shagar.El.Lamoon.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": "compilation track, identical title to the album original"
   },
   {
    "album": "الليلة يا سمرة الجزء الثاني",
@@ -1507,7 +1613,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/mohamedmounirofficial/mohamed-mounir-ya-amay-official-audio-l",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "الملك (أغاني مسرحية الملك هو الملك)",
@@ -1521,7 +1628,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A109934542",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الملك (أغاني مسرحية الملك هو الملك)",
@@ -1535,7 +1643,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/muhammad-samir-i-i/owlj2oxcl5aw",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الملك (أغاني مسرحية الملك هو الملك)",
@@ -1549,7 +1658,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A96422937",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الملك (أغاني مسرحية الملك هو الملك)",
@@ -1563,7 +1673,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A179358787",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الملك (أغاني مسرحية الملك هو الملك)",
@@ -1577,7 +1688,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A312123043",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الملك (أغاني مسرحية الملك هو الملك)",
@@ -1591,7 +1703,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A75380213",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الملك (أغاني مسرحية الملك هو الملك)",
@@ -1605,7 +1718,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A96422930",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الملك (أغاني مسرحية الملك هو الملك)",
@@ -1619,7 +1733,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A70215548",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الملك (أغاني مسرحية الملك هو الملك)",
@@ -1633,7 +1748,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A70215549",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الملك (أغاني مسرحية الملك هو الملك)",
@@ -1647,7 +1763,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/muhammad-samir-i-i/4h7x3dcfu8j9",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "الملك (أغاني مسرحية الملك هو الملك)",
@@ -1661,7 +1778,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A47771903",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "باب الجمال",
@@ -1675,7 +1793,8 @@
    "continuous_album": true,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/lxldm297tpfp/naeimmmmmmmmmmm",
-   "evidence_level": "insufficient"
+   "evidence_level": "insufficient",
+   "note": "the only upload is the whole album as one continuous file; not cut into tracks"
   },
   {
    "album": "باب الجمال",
@@ -1689,7 +1808,8 @@
    "continuous_album": true,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/lxldm297tpfp/naeimmmmmmmmmmm",
-   "evidence_level": "insufficient"
+   "evidence_level": "insufficient",
+   "note": "the only upload is the whole album as one continuous file; not cut into tracks"
   },
   {
    "album": "باب الجمال",
@@ -1703,7 +1823,8 @@
    "continuous_album": true,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/lxldm297tpfp/naeimmmmmmmmmmm",
-   "evidence_level": "insufficient"
+   "evidence_level": "insufficient",
+   "note": "the only upload is the whole album as one continuous file; not cut into tracks"
   },
   {
    "album": "باب الجمال",
@@ -1717,7 +1838,8 @@
    "continuous_album": true,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/lxldm297tpfp/naeimmmmmmmmmmm",
-   "evidence_level": "insufficient"
+   "evidence_level": "insufficient",
+   "note": "the only upload is the whole album as one continuous file; not cut into tracks"
   },
   {
    "album": "باب الجمال",
@@ -1731,7 +1853,8 @@
    "continuous_album": true,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/lxldm297tpfp/naeimmmmmmmmmmm",
-   "evidence_level": "insufficient"
+   "evidence_level": "insufficient",
+   "note": "the only upload is the whole album as one continuous file; not cut into tracks"
   },
   {
    "album": "بريء",
@@ -1745,7 +1868,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Barea_Original_Quality/08.Ya.Marakbey.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "بريء",
@@ -1759,7 +1883,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Barea_Original_Quality/03.El.Gira.Wel.Eshra.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "بريء",
@@ -1773,7 +1898,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Barea_Original_Quality/01.Atshan.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "بريء",
@@ -1787,7 +1913,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Barea_Original_Quality/02.Barea.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "بريء",
@@ -1801,7 +1928,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Barea_Original_Quality/04.El.Hayah.Lel.Hayah.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "بريء",
@@ -1815,7 +1943,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Barea_Original_Quality/05.El.Quds.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "بريء",
@@ -1829,7 +1958,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Barea_Original_Quality/07.Ya.Ghorbty.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "بريء",
@@ -1843,7 +1973,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Barea_Original_Quality/06.Shabak.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "بنتولد",
@@ -1857,7 +1988,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Benetweled_Original_Quality/03.Bentweled.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "بنتولد",
@@ -1871,7 +2003,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Benetweled_Original_Quality/08.Soaal.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "بنتولد",
@@ -1885,7 +2018,8 @@
    "continuous_album": false,
    "source": "same recording as طعم البيوت",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Taam_El_Beyout_Original_Quality/07.Soa-al.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": "compilation track, identical title to the album original"
   },
   {
    "album": "بنتولد",
@@ -1899,7 +2033,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Benetweled_Original_Quality/07.Saheret.Layaly.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "بنتولد",
@@ -1913,7 +2048,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Benetweled_Original_Quality/06.Meddy.Eedek.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "بنتولد",
@@ -1927,7 +2063,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Benetweled_Original_Quality/05.haly.Dafayrek.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "بنتولد",
@@ -1941,7 +2078,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Benetweled_Original_Quality/09.Ya.Aaroset.El.Neil.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "بنتولد",
@@ -1955,7 +2093,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Benetweled_Original_Quality/01.Afth.Zorar.Amesy.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "بنتولد",
@@ -1969,7 +2108,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Benetweled_Original_Quality/04.Ghareeba.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "بنتولد",
@@ -1983,7 +2123,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Benetweled_Original_Quality/02.Akalem.El.Amar.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "حبيبتي",
@@ -1997,7 +2138,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/good-bye-lenin/c6qxal8l3dhp",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "حبيبتي",
@@ -2011,7 +2153,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/merajamie/at",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "حبيبتي",
@@ -2025,7 +2168,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/ahmed-r-mersal/mohamed-mounir-biban-el2alb",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "حبيبتي",
@@ -2039,7 +2183,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/good-bye-lenin/hct2uuqjiill",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "حبيبتي",
@@ -2053,7 +2198,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/ahmed-hussein13/mounir-eyak-t2en",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "حبيبتي",
@@ -2067,7 +2213,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/samirovic-9/egnu3bpljhtd",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "حبيبتي",
@@ -2081,7 +2228,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/good-bye-lenin/qqningpkuqd2",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "حبيبتي",
@@ -2095,7 +2243,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/ahmed-samir-242/mohamed-mounir-taht-el-matr",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "حبيبتي",
@@ -2109,7 +2258,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/nehal-h-egela/p2zywtlzftb8",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "حبيبتي",
@@ -2123,7 +2273,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/good-bye-lenin/0rev7vx9pvgz",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "حبيبتي",
@@ -2137,7 +2288,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/cloudfloating/ocabzh6si8dr",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "حبيبتي",
@@ -2151,7 +2303,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/good-bye-lenin/rjrugllh0wbx",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "حبيبتي",
@@ -2165,7 +2318,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/nehal-h-egela/cftcuko2ftj3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "حبيبتي",
@@ -2179,7 +2333,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/good-bye-lenin/ehtyxmcr0ep0",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "حبيبتي",
@@ -2193,7 +2348,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/good-bye-lenin/15g4plzibskx",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "رباعيات في حب الله",
@@ -2207,7 +2363,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Rubaiyyat_fi_Hob_Allah_Original_Quality/13.Le.Elah.Ella.Allah.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "رباعيات في حب الله",
@@ -2221,7 +2378,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Rubaiyyat_fi_Hob_Allah_Original_Quality/09.Bakeet.Fe.Grobe.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "رباعيات في حب الله",
@@ -2235,7 +2393,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Rubaiyyat_fi_Hob_Allah_Original_Quality/27.Ya.Raby.Hazen.Ana.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "رباعيات في حب الله",
@@ -2249,7 +2408,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Rubaiyyat_fi_Hob_Allah_Original_Quality/24.Tobt.Ya.Raby.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "رباعيات في حب الله",
@@ -2263,7 +2423,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Rubaiyyat_fi_Hob_Allah_Original_Quality/20.Samehny.Ya.Raby.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "رباعيات في حب الله",
@@ -2277,7 +2438,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Rubaiyyat_fi_Hob_Allah_Original_Quality/02.Al.Leil.Tawil.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "رباعيات في حب الله",
@@ -2291,7 +2453,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Rubaiyyat_fi_Hob_Allah_Original_Quality/14.Leh.Baket.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "رباعيات في حب الله",
@@ -2305,7 +2468,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Rubaiyyat_fi_Hob_Allah_Original_Quality/18.Rabe.Ehmeny.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "رباعيات في حب الله",
@@ -2319,7 +2483,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Rubaiyyat_fi_Hob_Allah_Original_Quality/10.Dawam.El.Hal.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "رباعيات في حب الله",
@@ -2333,7 +2498,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Rubaiyyat_fi_Hob_Allah_Original_Quality/22.Sobhan.Allah.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "رباعيات في حب الله",
@@ -2347,7 +2513,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Rubaiyyat_fi_Hob_Allah_Original_Quality/26.Ya.Rab.Ana.Zanby.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "رباعيات في حب الله",
@@ -2361,7 +2528,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Rubaiyyat_fi_Hob_Allah_Original_Quality/25.Ya.Allah.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "رباعيات في حب الله",
@@ -2375,7 +2543,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Rubaiyyat_fi_Hob_Allah_Original_Quality/30.Zaret.El.Sokkar.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "رباعيات في حب الله",
@@ -2389,7 +2558,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Rubaiyyat_fi_Hob_Allah_Original_Quality/03.Ana.Badaye.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "رباعيات في حب الله",
@@ -2403,7 +2573,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Rubaiyyat_fi_Hob_Allah_Original_Quality/12.Helw.We.Mor.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "رباعيات في حب الله",
@@ -2417,7 +2588,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Rubaiyyat_fi_Hob_Allah_Original_Quality/19.Reza.El.Roh.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "رباعيات في حب الله",
@@ -2431,7 +2603,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Rubaiyyat_fi_Hob_Allah_Original_Quality/08.Bagri.Ala.Mehly.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "رباعيات في حب الله",
@@ -2445,7 +2618,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Rubaiyyat_fi_Hob_Allah_Original_Quality/05.Aolt.Aaoz.Rabe.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "رباعيات في حب الله",
@@ -2459,7 +2633,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Rubaiyyat_fi_Hob_Allah_Original_Quality/23.Tayboon.Wel.Taybat.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "رباعيات في حب الله",
@@ -2473,7 +2648,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Rubaiyyat_fi_Hob_Allah_Original_Quality/29.Zo.El.Galala.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "رباعيات في حب الله",
@@ -2487,7 +2663,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Rubaiyyat_fi_Hob_Allah_Original_Quality/01.Aeb.We.Mastor.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "رباعيات في حب الله",
@@ -2501,7 +2678,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Rubaiyyat_fi_Hob_Allah_Original_Quality/28.Ya.Tair.El.Rouh.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "رباعيات في حب الله",
@@ -2515,7 +2693,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Rubaiyyat_fi_Hob_Allah_Original_Quality/06.Aolt.Ya.Reet.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "رباعيات في حب الله",
@@ -2529,7 +2708,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Rubaiyyat_fi_Hob_Allah_Original_Quality/17.Rab.El.Arbab.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "رباعيات في حب الله",
@@ -2543,7 +2723,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Rubaiyyat_fi_Hob_Allah_Original_Quality/07.Ater.Tayeb.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "رباعيات في حب الله",
@@ -2557,7 +2738,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Rubaiyyat_fi_Hob_Allah_Original_Quality/04.Ana.Wa.Geyleh.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "رباعيات في حب الله",
@@ -2571,7 +2753,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Rubaiyyat_fi_Hob_Allah_Original_Quality/11.Gany.El.Reh.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "رباعيات في حب الله",
@@ -2585,7 +2768,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Rubaiyyat_fi_Hob_Allah_Original_Quality/15.Norhom.Ben.Ayadehom.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "رباعيات في حب الله",
@@ -2599,7 +2783,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Rubaiyyat_fi_Hob_Allah_Original_Quality/16.Norhom.Taher.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "رباعيات في حب الله",
@@ -2613,12 +2798,13 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Rubaiyyat_fi_Hob_Allah_Original_Quality/21.Sobhan.Allah.Alnor.Wahag.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "سنغلات 2025-2026",
    "year": "2026",
-   "track": null,
+   "track": 3,
    "title": "في حته لوحدي",
    "path": "سنغلات 2025-2026/03 - سنغلات 2025-2026 - في حته لوحدي.mp3",
    "url": "https://cdn.jsdelivr.net/gh/xdeebx1/mounir-media@main/%D8%B3%D9%86%D8%BA%D9%84%D8%A7%D8%AA%202025-2026/03%20-%20%D8%B3%D9%86%D8%BA%D9%84%D8%A7%D8%AA%202025-2026%20-%20%D9%81%D9%8A%20%D8%AD%D8%AA%D9%87%20%D9%84%D9%88%D8%AD%D8%AF%D9%8A.mp3",
@@ -2627,12 +2813,28 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/mp-3_20260305_20260305/%D8%A7%D8%BA%D9%86%D9%8A%D8%A9%20%D9%81%D9%8A%20%D8%AD%D8%AA%D9%87%20%D9%84%D9%88%D8%AD%D8%AF%D9%8A%20-%20%D9%85%D8%AD%D9%85%D8%AF%20%D9%85%D9%86%D9%8A%D8%B1%20MP3.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "سنغلات 2025-2026",
    "year": "2026",
-   "track": null,
+   "track": 4,
+   "title": "رمضانا معاك",
+   "path": "سنغلات 2025-2026/04 - سنغلات 2025-2026 - رمضانا معاك.mp3",
+   "url": "https://cdn.jsdelivr.net/gh/xdeebx1/mounir-media@main/%D8%B3%D9%86%D8%BA%D9%84%D8%A7%D8%AA%202025-2026/04%20-%20%D8%B3%D9%86%D8%BA%D9%84%D8%A7%D8%AA%202025-2026%20-%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%D8%A7%20%D9%85%D8%B9%D8%A7%D9%83.mp3",
+   "duration_s": 132.5,
+   "size_bytes": 2120867,
+   "continuous_album": false,
+   "source": "soundcloud",
+   "source_url": "https://soundcloud.com/hamd-bebo/2026-e-bank",
+   "evidence_level": "single_source",
+   "note": "official title «رمضاننا معاك», E-Bank Ramadan 2026 ad single"
+  },
+  {
+   "album": "سنغلات 2025-2026",
+   "year": "2026",
+   "track": 5,
    "title": "تِعب (تتر حد أقصى)",
    "path": "سنغلات 2025-2026/05 - سنغلات 2025-2026 - تِعب (تتر حد أقصى).mp3",
    "url": "https://cdn.jsdelivr.net/gh/xdeebx1/mounir-media@main/%D8%B3%D9%86%D8%BA%D9%84%D8%A7%D8%AA%202025-2026/05%20-%20%D8%B3%D9%86%D8%BA%D9%84%D8%A7%D8%AA%202025-2026%20-%20%D8%AA%D9%90%D8%B9%D8%A8%20%28%D8%AA%D8%AA%D8%B1%20%D8%AD%D8%AF%20%D8%A3%D9%82%D8%B5%D9%89%29.mp3",
@@ -2641,12 +2843,13 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/mp-3_20260218_20260218_1654/%D8%A7%D8%BA%D9%86%D9%8A%D8%A9%20%D9%85%D8%AD%D9%85%D8%AF%20%D9%85%D9%86%D9%8A%D8%B1%20-%20%D8%AA%D9%90%D8%B9%D8%A8%20MP3.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "سنغلات 2025-2026",
    "year": "2026",
-   "track": null,
+   "track": 6,
    "title": "Bet3ally (بتعلي)",
    "path": "سنغلات 2025-2026/06 - سنغلات 2025-2026 - Bet3ally (بتعلي).mp3",
    "url": "https://cdn.jsdelivr.net/gh/xdeebx1/mounir-media@main/%D8%B3%D9%86%D8%BA%D9%84%D8%A7%D8%AA%202025-2026/06%20-%20%D8%B3%D9%86%D8%BA%D9%84%D8%A7%D8%AA%202025-2026%20-%20Bet3ally%20%28%D8%A8%D8%AA%D8%B9%D9%84%D9%8A%29.mp3",
@@ -2655,12 +2858,13 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/mp-3_20260110_202601/%D8%A7%D8%BA%D9%86%D9%8A%D8%A9%20%D8%A8%D8%AA%D8%B9%D9%84%D9%8A%20-%20%D9%85%D8%AD%D9%85%D8%AF%20%D9%85%D9%86%D9%8A%D8%B1%20MP3.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "سنغلات 2025-2026",
    "year": "2025",
-   "track": null,
+   "track": 7,
    "title": "Makani (feat. Mohamed Mounir)",
    "path": "سنغلات 2025-2026/07 - سنغلات 2025-2026 - Makani (feat. Mohamed Mounir).mp3",
    "url": "https://cdn.jsdelivr.net/gh/xdeebx1/mounir-media@main/%D8%B3%D9%86%D8%BA%D9%84%D8%A7%D8%AA%202025-2026/07%20-%20%D8%B3%D9%86%D8%BA%D9%84%D8%A7%D8%AA%202025-2026%20-%20Makani%20%28feat.%20Mohamed%20Mounir%29.mp3",
@@ -2669,12 +2873,13 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/mp-3_20251126_20251126/%D8%A7%D8%BA%D9%86%D9%8A%D8%A9%20%D9%85%D9%83%D8%A7%D9%86%D9%8A%20%20-%20%D8%A7%D9%84%D8%A3%D8%BA%D9%86%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9%20%D9%84%D8%A8%D8%B7%D9%88%D9%84%D8%A9%20%D9%83%D8%A3%D8%B3%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%20%D9%85%D8%AD%D9%85%D8%AF%20%D9%85%D9%86%D9%8A%D8%B1%20MP3.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "سنغلات 2025-2026",
    "year": "2025",
-   "track": null,
+   "track": 8,
    "title": "Kalam Forsan (feat. Mohamed Mounir)",
    "path": "سنغلات 2025-2026/08 - سنغلات 2025-2026 - Kalam Forsan (feat. Mohamed Mounir).mp3",
    "url": "https://cdn.jsdelivr.net/gh/xdeebx1/mounir-media@main/%D8%B3%D9%86%D8%BA%D9%84%D8%A7%D8%AA%202025-2026/08%20-%20%D8%B3%D9%86%D8%BA%D9%84%D8%A7%D8%AA%202025-2026%20-%20Kalam%20Forsan%20%28feat.%20Mohamed%20Mounir%29.mp3",
@@ -2683,12 +2888,28 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/mp-3_20251118_20251118/%D8%A7%D8%BA%D9%86%D9%8A%D8%A9%20%D9%83%D9%84%D8%A7%D9%85%20%D9%81%D8%B1%D8%B3%D8%A7%D9%86%20-%20%D9%88%D9%8A%D8%AC%D8%B2%20-%20%D9%85%D8%AD%D9%85%D8%AF%20%D9%85%D9%86%D9%8A%D8%B1%20MP3.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "سنغلات 2025-2026",
    "year": "2025",
-   "track": null,
+   "track": 9,
+   "title": "حراس الحياة فلسطيني (مع فنانين)",
+   "path": "سنغلات 2025-2026/09 - سنغلات 2025-2026 - حراس الحياة فلسطيني (مع فنانين).mp3",
+   "url": "https://cdn.jsdelivr.net/gh/xdeebx1/mounir-media@main/%D8%B3%D9%86%D8%BA%D9%84%D8%A7%D8%AA%202025-2026/09%20-%20%D8%B3%D9%86%D8%BA%D9%84%D8%A7%D8%AA%202025-2026%20-%20%D8%AD%D8%B1%D8%A7%D8%B3%20%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9%20%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%20%28%D9%85%D8%B9%20%D9%81%D9%86%D8%A7%D9%86%D9%8A%D9%86%29.mp3",
+   "duration_s": 437.3,
+   "size_bytes": 6998869,
+   "continuous_album": false,
+   "source": "soundcloud",
+   "source_url": "https://soundcloud.com/hend-seleit/fg877jm4fbbe",
+   "evidence_level": "single_source",
+   "note": "event performance of the operetta from احتفالية مصر وطن السلام 2025, not the studio single"
+  },
+  {
+   "album": "سنغلات 2025-2026",
+   "year": "2025",
+   "track": 10,
    "title": "Ben El Benen",
    "path": "سنغلات 2025-2026/10 - سنغلات 2025-2026 - Ben El Benen.mp3",
    "url": "https://cdn.jsdelivr.net/gh/xdeebx1/mounir-media@main/%D8%B3%D9%86%D8%BA%D9%84%D8%A7%D8%AA%202025-2026/10%20-%20%D8%B3%D9%86%D8%BA%D9%84%D8%A7%D8%AA%202025-2026%20-%20Ben%20El%20Benen.mp3",
@@ -2697,12 +2918,13 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/mp-3_20250910_20250910/%D8%A7%D8%BA%D9%86%D9%8A%D8%A9%20%D8%A8%D9%8A%D9%86%20%D8%A7%D9%84%D8%A8%D9%8A%D9%86%D9%8A%D9%86%20-%20%D9%85%D8%AD%D9%85%D8%AF%20%D9%85%D9%86%D9%8A%D8%B1%20MP3.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "سنغلات 2025-2026",
    "year": "2025",
-   "track": null,
+   "track": 11,
    "title": "ضيّ (من فيلم سيرة أهل الضيّ)",
    "path": "سنغلات 2025-2026/11 - سنغلات 2025-2026 - ضيّ (من فيلم سيرة أهل الضيّ).mp3",
    "url": "https://cdn.jsdelivr.net/gh/xdeebx1/mounir-media@main/%D8%B3%D9%86%D8%BA%D9%84%D8%A7%D8%AA%202025-2026/11%20-%20%D8%B3%D9%86%D8%BA%D9%84%D8%A7%D8%AA%202025-2026%20-%20%D8%B6%D9%8A%D9%91%20%28%D9%85%D9%86%20%D9%81%D9%8A%D9%84%D9%85%20%D8%B3%D9%8A%D8%B1%D8%A9%20%D8%A3%D9%87%D9%84%20%D8%A7%D9%84%D8%B6%D9%8A%D9%91%29.mp3",
@@ -2711,12 +2933,13 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/mp-3_20250831_20250831_2133/%D8%A3%D8%BA%D9%86%D9%8A%D8%A9%20%D8%B6%D9%8A%20-%20%D9%85%D8%AD%D9%85%D8%AF%20%D9%85%D9%86%D9%8A%D8%B1%20MP3.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "سنغلات 2025-2026",
    "year": "2025",
-   "track": null,
+   "track": 12,
    "title": "Ana Allazy",
    "path": "سنغلات 2025-2026/12 - سنغلات 2025-2026 - Ana Allazy.mp3",
    "url": "https://cdn.jsdelivr.net/gh/xdeebx1/mounir-media@main/%D8%B3%D9%86%D8%BA%D9%84%D8%A7%D8%AA%202025-2026/12%20-%20%D8%B3%D9%86%D8%BA%D9%84%D8%A7%D8%AA%202025-2026%20-%20Ana%20Allazy.mp3",
@@ -2725,12 +2948,13 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/mp-3_20250730_20250730_2137/%D8%A7%D8%BA%D9%86%D9%8A%D8%A9%20%D8%A3%D9%86%D8%A7%20%D8%A7%D9%84%D8%B0%D9%8A%20-%20%D9%85%D8%AD%D9%85%D8%AF%20%D9%85%D9%86%D9%8A%D8%B1%20MP3.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "سنغلات 2025-2026",
    "year": "2025",
-   "track": null,
+   "track": 14,
    "title": "Malamehna",
    "path": "سنغلات 2025-2026/14 - سنغلات 2025-2026 - Malamehna.mp3",
    "url": "https://cdn.jsdelivr.net/gh/xdeebx1/mounir-media@main/%D8%B3%D9%86%D8%BA%D9%84%D8%A7%D8%AA%202025-2026/14%20-%20%D8%B3%D9%86%D8%BA%D9%84%D8%A7%D8%AA%202025-2026%20-%20Malamehna.mp3",
@@ -2739,7 +2963,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/mp-3_20250611/%D8%A7%D8%BA%D9%86%D9%8A%D8%A9%20%D9%85%D9%84%D8%A7%D9%85%D8%AD%D9%86%D8%A7%20-%20%D9%85%D8%AD%D9%85%D8%AF%20%D9%85%D9%86%D9%8A%D8%B1%20MP3.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "شبابيك",
@@ -2753,7 +2978,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Shababek_Original_Quality/04.El.Leila.Ya.Samra.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "شبابيك",
@@ -2767,7 +2993,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Shababek_Original_Quality/05.Shababek.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "شبابيك",
@@ -2781,7 +3008,23 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Shababek_Original_Quality/06.Shagar.El.Lamoon.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
+  },
+  {
+   "album": "شبابيك",
+   "year": 1981,
+   "track": 4,
+   "title": "كريشدو",
+   "path": "شبابيك/04 - شبابيك - كريشدو.mp3",
+   "url": "https://cdn.jsdelivr.net/gh/xdeebx1/mounir-media@main/%D8%B4%D8%A8%D8%A7%D8%A8%D9%8A%D9%83/04%20-%20%D8%B4%D8%A8%D8%A7%D8%A8%D9%8A%D9%83%20-%20%D9%83%D8%B1%D9%8A%D8%B4%D8%AF%D9%88.mp3",
+   "duration_s": 384.3,
+   "size_bytes": 6149576,
+   "continuous_album": false,
+   "source": "soundcloud",
+   "source_url": "https://soundcloud.com/islamshouman/guafqwzp9f4o",
+   "evidence_level": "disputed",
+   "note": "discography spells the title «كريشدو»; MusicBrainz, CritiqueBrainz, cassette.digital and mohamedmounir.com all give «كريشندو», 6:29"
   },
   {
    "album": "شبابيك",
@@ -2795,7 +3038,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Shababek_Original_Quality/02.Ashky.Le.Mein.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "شبابيك",
@@ -2809,7 +3053,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Shababek_Original_Quality/07.Ya.Zamany.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "شبابيك",
@@ -2823,7 +3068,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A279857901",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "شبابيك",
@@ -2837,7 +3083,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Shababek_Original_Quality/03.El.Koon.Kolo.Beydor.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "شيكولاتة",
@@ -2851,7 +3098,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Chocolata_Original_Quality/06.Mesh.Garea.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "شيكولاتة",
@@ -2865,7 +3113,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Chocolata_Original_Quality/02.Chocolata.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "شيكولاتة",
@@ -2879,7 +3128,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Chocolata_Original_Quality/08.Ya.Tair.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "شيكولاتة",
@@ -2893,7 +3143,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Chocolata_Original_Quality/05.Mazamir.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "شيكولاتة",
@@ -2907,7 +3158,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Chocolata_Original_Quality/03.El.Emara.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "شيكولاتة",
@@ -2921,7 +3173,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Chocolata_Original_Quality/07.Shams.El.Maghib.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "شيكولاتة",
@@ -2935,7 +3188,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Chocolata_Original_Quality/04.Kol.El.Hagat.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "شيكولاتة",
@@ -2949,7 +3203,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Chocolata_Original_Quality/01.Bara.El.Shababek.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "طعم البيوت",
@@ -2963,7 +3218,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Taam_El_Beyout_Original_Quality/12.Yunis.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "طعم البيوت",
@@ -2977,7 +3233,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Taam_El_Beyout_Original_Quality/05.Mesh.Mehtag.Atoub.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "طعم البيوت",
@@ -2991,7 +3248,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Taam_El_Beyout_Original_Quality/04.Men.Gher.Kesouf.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "طعم البيوت",
@@ -3005,7 +3263,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Taam_El_Beyout_Original_Quality/09.Taam.El.Beyout.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "طعم البيوت",
@@ -3019,7 +3278,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Taam_El_Beyout_Original_Quality/10.Yabo.El.Taqeya.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "طعم البيوت",
@@ -3033,7 +3293,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Taam_El_Beyout_Original_Quality/03.Maaki.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "طعم البيوت",
@@ -3047,7 +3308,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Taam_El_Beyout_Original_Quality/01.Kan.Fadel.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "طعم البيوت",
@@ -3061,7 +3323,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Taam_El_Beyout_Original_Quality/06.Naygri.Beh.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "طعم البيوت",
@@ -3075,7 +3338,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Taam_El_Beyout_Original_Quality/02.Lezaman.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "طعم البيوت",
@@ -3089,7 +3353,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Taam_El_Beyout_Original_Quality/08.Taht.El.Yasmina.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "طعم البيوت",
@@ -3103,7 +3368,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Taam_El_Beyout_Original_Quality/07.Soa-al.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "طعم البيوت",
@@ -3117,7 +3383,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Taam_El_Beyout_Original_Quality/11.Yunis.Karyouki.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "في عشق البنات",
@@ -3131,7 +3398,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Fi_Eshea_El_Banat_Original_Quality/09.talbElSamah.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "في عشق البنات",
@@ -3145,7 +3413,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Fi_Eshea_El_Banat_Original_Quality/04.Fi%20Eshea%20El%20Banat.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "في عشق البنات",
@@ -3159,7 +3428,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Fi_Eshea_El_Banat_Original_Quality/06.Khayef.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "في عشق البنات",
@@ -3173,7 +3443,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Fi_Eshea_El_Banat_Original_Quality/11.yaTairYaTayer.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "في عشق البنات",
@@ -3187,7 +3458,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Fi_Eshea_El_Banat_Original_Quality/10.Washry.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "في عشق البنات",
@@ -3201,7 +3473,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Fi_Eshea_El_Banat_Original_Quality/02.Dawr%20Al%20Nas.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "في عشق البنات",
@@ -3215,7 +3488,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Fi_Eshea_El_Banat_Original_Quality/08.Seidy.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "في عشق البنات",
@@ -3229,7 +3503,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Fi_Eshea_El_Banat_Original_Quality/05.Hawen%20Ya%20Leil.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "في عشق البنات",
@@ -3243,7 +3518,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Fi_Eshea_El_Banat_Original_Quality/01.Ana%20Bashaa%20El%20Bahr.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "في عشق البنات",
@@ -3257,7 +3533,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Fi_Eshea_El_Banat_Original_Quality/07.rabakLamaYered.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "في عشق البنات",
@@ -3271,7 +3548,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Fi_Eshea_El_Banat_Original_Quality/03.Fi%20Eshea%20El%20Banat%20(Remix).mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "محمد منير (المعروف بـعلموني عنيكي)",
@@ -3285,7 +3563,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Alymony_3neeky_Original_Quality/02.Alemoony.Ainayk.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "محمد منير (المعروف بـعلموني عنيكي)",
@@ -3299,7 +3578,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Alymony_3neeky_Original_Quality/04.Donya.Rayha.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "محمد منير (المعروف بـعلموني عنيكي)",
@@ -3313,7 +3593,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Alymony_3neeky_Original_Quality/10.Ya.Sabeya.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "محمد منير (المعروف بـعلموني عنيكي)",
@@ -3327,7 +3608,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Alymony_3neeky_Original_Quality/03.Amana.Ya.Bahr.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "محمد منير (المعروف بـعلموني عنيكي)",
@@ -3341,7 +3623,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Alymony_3neeky_Original_Quality/07.Ol.Lil.Ghareb.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "محمد منير (المعروف بـعلموني عنيكي)",
@@ -3355,7 +3638,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Alymony_3neeky_Original_Quality/06.Fe.Aniky.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "محمد منير (المعروف بـعلموني عنيكي)",
@@ -3369,7 +3653,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Alymony_3neeky_Original_Quality/08.Ya.Azab.Nafsy.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "محمد منير (المعروف بـعلموني عنيكي)",
@@ -3383,7 +3668,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Alymony_3neeky_Original_Quality/01.Ah.Ya.Bald.Ya.Ghareeba.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "محمد منير (المعروف بـعلموني عنيكي)",
@@ -3397,7 +3683,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Alymony_3neeky_Original_Quality/09.Ya.Maay.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "محمد منير (المعروف بـعلموني عنيكي)",
@@ -3411,7 +3698,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Alymony_3neeky_Original_Quality/05.El.Rezq.Ala.Allah.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "مشوار",
@@ -3425,7 +3713,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A81563607",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "مشوار",
@@ -3439,7 +3728,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A96260879",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "مشوار",
@@ -3453,7 +3743,8 @@
    "continuous_album": false,
    "source": "same recording as محمد منير (المعروف بـعلموني عنيكي)",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Alymony_3neeky_Original_Quality/07.Ol.Lil.Ghareb.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": "compilation track, identical title to the album original"
   },
   {
    "album": "مشوار",
@@ -3467,7 +3758,8 @@
    "continuous_album": false,
    "source": "same recording as بريء",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Barea_Original_Quality/08.Ya.Marakbey.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": "compilation track, identical title to the album original"
   },
   {
    "album": "مشوار",
@@ -3481,7 +3773,8 @@
    "continuous_album": false,
    "source": "same recording as شبابيك",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Shababek_Original_Quality/06.Shagar.El.Lamoon.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": "compilation track, identical title to the album original"
   },
   {
    "album": "مشوار",
@@ -3495,7 +3788,8 @@
    "continuous_album": false,
    "source": "same recording as محمد منير (المعروف بـعلموني عنيكي)",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Alymony_3neeky_Original_Quality/02.Alemoony.Ainayk.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": "compilation track, identical title to the album original"
   },
   {
    "album": "مشوار",
@@ -3509,7 +3803,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A279562713",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "مشوار",
@@ -3523,7 +3818,8 @@
    "continuous_album": false,
    "source": "same recording as بنتولد",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Benetweled_Original_Quality/07.Saheret.Layaly.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": "compilation track, identical title to the album original"
   },
   {
    "album": "مشوار",
@@ -3537,7 +3833,8 @@
    "continuous_album": false,
    "source": "same recording as محمد منير (المعروف بـعلموني عنيكي)",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Alymony_3neeky_Original_Quality/10.Ya.Sabeya.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": "compilation track, identical title to the album original"
   },
   {
    "album": "مشوار",
@@ -3551,7 +3848,8 @@
    "continuous_album": false,
    "source": "same recording as إتكلمي",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Etkalmey_Original_Quality/08.Oqd.El.Fol.Wel.Yasmin.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": "compilation track, identical title to the album original"
   },
   {
    "album": "مشوار",
@@ -3565,7 +3863,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A119144165",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "مشوار",
@@ -3579,7 +3878,8 @@
    "continuous_album": false,
    "source": "same recording as بنتولد",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Benetweled_Original_Quality/09.Ya.Aaroset.El.Neil.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": "compilation track, identical title to the album original"
   },
   {
    "album": "مشوار",
@@ -3593,7 +3893,8 @@
    "continuous_album": false,
    "source": "same recording as محمد منير (المعروف بـعلموني عنيكي)",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Alymony_3neeky_Original_Quality/06.Fe.Aniky.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": "compilation track, identical title to the album original"
   },
   {
    "album": "مشوار",
@@ -3607,7 +3908,8 @@
    "continuous_album": false,
    "source": "same recording as بنتولد",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Benetweled_Original_Quality/03.Bentweled.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": "compilation track, identical title to the album original"
   },
   {
    "album": "مشوار",
@@ -3621,7 +3923,8 @@
    "continuous_album": false,
    "source": "same recording as محمد منير (المعروف بـعلموني عنيكي)",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Alymony_3neeky_Original_Quality/03.Amana.Ya.Bahr.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": "compilation track, identical title to the album original"
   },
   {
    "album": "مشوار",
@@ -3635,7 +3938,8 @@
    "continuous_album": false,
    "source": "same recording as طعم البيوت",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Taam_El_Beyout_Original_Quality/07.Soa-al.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": "compilation track, identical title to the album original"
   },
   {
    "album": "مشوار",
@@ -3649,7 +3953,8 @@
    "continuous_album": false,
    "source": "same recording as محمد منير (المعروف بـعلموني عنيكي)",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Alymony_3neeky_Original_Quality/05.El.Rezq.Ala.Allah.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": "compilation track, identical title to the album original"
   },
   {
    "album": "مقدرش",
@@ -3663,7 +3968,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/muhammad-samir-i-i/cpilpq5hffxj",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "مقدرش",
@@ -3677,7 +3983,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/amer-omar-1/ozs6s4mjgtxr",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "مقدرش",
@@ -3691,7 +3998,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/muhammad-samir-i-i/icwg7not9vuw",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "مقدرش",
@@ -3705,7 +4013,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A93585329",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "مقدرش",
@@ -3719,7 +4028,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A96426449",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "مقدرش",
@@ -3733,7 +4043,23 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/muhammad-samir-i-i/32ef0ol5qj2y",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
+  },
+  {
+   "album": "مقدرش",
+   "year": 1992,
+   "track": 7,
+   "title": "مقدرش",
+   "path": "مقدرش/07 - مقدرش - مقدرش.mp3",
+   "url": "https://cdn.jsdelivr.net/gh/xdeebx1/mounir-media@main/%D9%85%D9%82%D8%AF%D8%B1%D8%B4/07%20-%20%D9%85%D9%82%D8%AF%D8%B1%D8%B4%20-%20%D9%85%D9%82%D8%AF%D8%B1%D8%B4.mp3",
+   "duration_s": 72.5,
+   "size_bytes": 1161379,
+   "continuous_album": false,
+   "source": "soundcloud",
+   "source_url": "https://soundcloud.com/keltoukhy/mohamed-mounir-madarsh",
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "مقدرش",
@@ -3747,7 +4073,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A84011022",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "مقدرش",
@@ -3761,7 +4088,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/muhammad-samir-i-i/rpcahclgfqvu",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "مقدرش",
@@ -3775,7 +4103,8 @@
    "continuous_album": false,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/ahmed-alrajhi/eiynhvlm9jql",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "ممكن",
@@ -3789,7 +4118,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Momkin_Original_Quality/03.El.Leila.Di.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "ممكن",
@@ -3803,7 +4133,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Momkin_Original_Quality/06.Nazra.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "ممكن",
@@ -3817,7 +4148,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Momkin_Original_Quality/04.Hawadeit.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "ممكن",
@@ -3831,7 +4163,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Momkin_Original_Quality/02.Borg.El.Hamam.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "ممكن",
@@ -3845,7 +4178,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Momkin_Original_Quality/08.Ya.Bent.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "ممكن",
@@ -3859,7 +4193,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Momkin_Original_Quality/07.Shetah.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "ممكن",
@@ -3873,7 +4208,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Momkin_Original_Quality/05.Momkin.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "ممكن",
@@ -3887,7 +4223,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Momkin_Original_Quality/01.Agmal.Hekaya.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "من أول لمسة",
@@ -3901,7 +4238,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Mn_Awel_Lamsa_Original_Quality/04.Albk.Ala.Albey.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "من أول لمسة",
@@ -3915,7 +4253,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Mn_Awel_Lamsa_Original_Quality/05.Bel.Haz.Wel.Sodaf.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "من أول لمسة",
@@ -3929,7 +4268,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Mn_Awel_Lamsa_Original_Quality/08.Omr.Ainey.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "من أول لمسة",
@@ -3943,7 +4283,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Mn_Awel_Lamsa_Original_Quality/10.Ya.Habeby.Odly.Tany.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "من أول لمسة",
@@ -3957,7 +4298,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Mn_Awel_Lamsa_Original_Quality/09.Ya.Ana.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "من أول لمسة",
@@ -3971,7 +4313,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Mn_Awel_Lamsa_Original_Quality/03.Albak.El.Shater.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "من أول لمسة",
@@ -3985,7 +4328,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Mn_Awel_Lamsa_Original_Quality/02.Alb.El.Hayah.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "من أول لمسة",
@@ -3999,7 +4343,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Mn_Awel_Lamsa_Original_Quality/07.Mn.Awel.Lamsa.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "من أول لمسة",
@@ -4013,7 +4358,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Mn_Awel_Lamsa_Original_Quality/01.Abl.Matehlam.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "من أول لمسة",
@@ -4027,7 +4373,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Mn_Awel_Lamsa_Original_Quality/06.Laila.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "وسط الدايرة",
@@ -4041,7 +4388,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_West_El_Dayra_Original_Quality/07.Sefsafa.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "وسط الدايرة",
@@ -4055,7 +4403,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_West_El_Dayra_Original_Quality/03.El.Nas.Namet.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "وسط الدايرة",
@@ -4069,7 +4418,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_West_El_Dayra_Original_Quality/01.Aashaik.Nada.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "وسط الدايرة",
@@ -4083,7 +4433,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_West_El_Dayra_Original_Quality/06.Oh.Papa.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "وسط الدايرة",
@@ -4097,7 +4448,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_West_El_Dayra_Original_Quality/05.Hekmet.El.Aqdar.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "وسط الدايرة",
@@ -4111,7 +4463,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_West_El_Dayra_Original_Quality/04.Hata.Hata.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "وسط الدايرة",
@@ -4125,7 +4478,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_West_El_Dayra_Original_Quality/02.Athada.Layalyk.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "وسط الدايرة",
@@ -4139,7 +4493,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_West_El_Dayra_Original_Quality/08.West.El.Dayra.mp3",
-   "evidence_level": "disputed"
+   "evidence_level": "disputed",
+   "note": ""
   },
   {
    "album": "وطن",
@@ -4153,7 +4508,8 @@
    "continuous_album": true,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/youssef-maged-91638551/mohamed-mounir_watan",
-   "evidence_level": "insufficient"
+   "evidence_level": "insufficient",
+   "note": "the only upload is the whole album as one continuous file; not cut into tracks"
   },
   {
    "album": "وطن",
@@ -4167,7 +4523,8 @@
    "continuous_album": true,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/youssef-maged-91638551/mohamed-mounir_watan",
-   "evidence_level": "insufficient"
+   "evidence_level": "insufficient",
+   "note": "the only upload is the whole album as one continuous file; not cut into tracks"
   },
   {
    "album": "وطن",
@@ -4181,7 +4538,8 @@
    "continuous_album": true,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/youssef-maged-91638551/mohamed-mounir_watan",
-   "evidence_level": "insufficient"
+   "evidence_level": "insufficient",
+   "note": "the only upload is the whole album as one continuous file; not cut into tracks"
   },
   {
    "album": "وطن",
@@ -4195,7 +4553,8 @@
    "continuous_album": true,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/youssef-maged-91638551/mohamed-mounir_watan",
-   "evidence_level": "insufficient"
+   "evidence_level": "insufficient",
+   "note": "the only upload is the whole album as one continuous file; not cut into tracks"
   },
   {
    "album": "وطن",
@@ -4209,7 +4568,8 @@
    "continuous_album": true,
    "source": "soundcloud",
    "source_url": "https://soundcloud.com/youssef-maged-91638551/mohamed-mounir_watan",
-   "evidence_level": "insufficient"
+   "evidence_level": "insufficient",
+   "note": "the only upload is the whole album as one continuous file; not cut into tracks"
   },
   {
    "album": "يا أهل العرب .. والطرب",
@@ -4223,7 +4583,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ya_Ahl_El_Arab_W_El_Tarb_Original_Quality/01.3oyoun.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "يا أهل العرب .. والطرب",
@@ -4237,7 +4598,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ya_Ahl_El_Arab_W_El_Tarb_Original_Quality/02.Ya.Roman.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "يا أهل العرب .. والطرب",
@@ -4251,7 +4613,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ya_Ahl_El_Arab_W_El_Tarb_Original_Quality/03.Ya.Ahl.El.Arab.W.El.Tarb.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "يا أهل العرب .. والطرب",
@@ -4265,7 +4628,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ya_Ahl_El_Arab_W_El_Tarb_Original_Quality/04.Albi.Maishbhnesh.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "يا أهل العرب .. والطرب",
@@ -4279,7 +4643,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ya_Ahl_El_Arab_W_El_Tarb_Original_Quality/05.Hara.El.Saqueen.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "يا أهل العرب .. والطرب",
@@ -4293,7 +4658,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ya_Ahl_El_Arab_W_El_Tarb_Original_Quality/06.El.Bo3d.Naar.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "يا أهل العرب .. والطرب",
@@ -4307,7 +4673,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ya_Ahl_El_Arab_W_El_Tarb_Original_Quality/07.Ya.Abu.El.Ta2ya.Shobaky.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "يا أهل العرب .. والطرب",
@@ -4321,7 +4688,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ya_Ahl_El_Arab_W_El_Tarb_Original_Quality/08.Fe.3eneki.Ghrba.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "يا أهل العرب .. والطرب",
@@ -4335,7 +4703,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ya_Ahl_El_Arab_W_El_Tarb_Original_Quality/09.Layaly.1.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "يا أهل العرب .. والطرب",
@@ -4349,7 +4718,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ya_Ahl_El_Arab_W_El_Tarb_Original_Quality/10.Eliia.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "يا أهل العرب .. والطرب",
@@ -4363,7 +4733,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ya_Ahl_El_Arab_W_El_Tarb_Original_Quality/11.Belady.Ya.Arab.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "يا أهل العرب .. والطرب",
@@ -4377,7 +4748,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ya_Ahl_El_Arab_W_El_Tarb_Original_Quality/12.Efta7o.Ya.Hamam..El.Salam.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "يا أهل العرب .. والطرب",
@@ -4391,7 +4763,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ya_Ahl_El_Arab_W_El_Tarb_Original_Quality/13.Amgad.Ya.Arab..Yegy.Zaman.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "يا أهل العرب .. والطرب",
@@ -4405,7 +4778,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ya_Ahl_El_Arab_W_El_Tarb_Original_Quality/14.Ya.Hamam.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "يا أهل العرب .. والطرب",
@@ -4419,7 +4793,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ya_Ahl_El_Arab_W_El_Tarb_Original_Quality/15.Layaly.2.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "يا اسكندرية",
@@ -4433,7 +4808,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ya_Eskenderia_Original_Quality/05.El.Maryala.El.Kohly.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "يا اسكندرية",
@@ -4447,7 +4823,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ya_Eskenderia_Original_Quality/08.Ya.Eskenderia.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "يا اسكندرية",
@@ -4461,7 +4838,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ya_Eskenderia_Original_Quality/02.Alf.La.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "يا اسكندرية",
@@ -4475,7 +4853,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ya_Eskenderia_Original_Quality/06.Etkalemo.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "يا اسكندرية",
@@ -4489,7 +4868,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ya_Eskenderia_Original_Quality/03.Amar.Safy.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "يا اسكندرية",
@@ -4503,7 +4883,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ya_Eskenderia_Original_Quality/07.Kedooda.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "يا اسكندرية",
@@ -4517,7 +4898,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ya_Eskenderia_Original_Quality/01.Ady.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   },
   {
    "album": "يا اسكندرية",
@@ -4531,7 +4913,8 @@
    "continuous_album": false,
    "source": "archive.org",
    "source_url": "https://archive.org/download/Album_MohamedMounir_Ya_Eskenderia_Original_Quality/04.Balah.Emremy.mp3",
-   "evidence_level": "single_source"
+   "evidence_level": "single_source",
+   "note": ""
   }
  ]
 }
